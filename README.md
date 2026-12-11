@@ -1,5 +1,12 @@
 # GameVault
 
+<p align="center">
+  <img src="https://img.shields.io/badge/.NET-10-512BD4?style=flat-square&logo=dotnet" alt=".NET 10">
+  <img src="https://img.shields.io/badge/tests-7%20passing-brightgreen?style=flat-square" alt="Tests">
+  <img src="https://img.shields.io/badge/license-MIT-yellow?style=flat-square" alt="License">
+  <img src="https://img.shields.io/badge/architecture-clean%20architecture-blue?style=flat-square" alt="Clean Architecture">
+</p>
+
 GameVault est un catalogue de jeux PC classés par année. L'interface est servie par ASP.NET Core (HTML, CSS, JavaScript) et une API REST minimaliste en C# fournit les données du catalogue.
 
 ## Architecture
@@ -70,6 +77,10 @@ Les tests d'intégration couvrent le tri du catalogue, le filtre par année, la 
 - `GET /api/games/years` : années présentes dans le catalogue.
 
 Les données sont définies dans `src/GameVault.Infrastructure/GameCatalog.cs`. Les images sont rangées dans `src/GameVault.Api/wwwroot/images/`.
+
+## Licence
+
+Distribué sous licence **MIT**. Voir le fichier [LICENSE](LICENSE).
 
 ## Développement
 
